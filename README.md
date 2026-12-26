@@ -12,7 +12,7 @@ Laboratorio virtualizado de infraestructura en contenedores, segmentación de re
 
 ---
 
-## 🌐 K8s Security Lab — Arquitectura
+## 🌐  Security Lab — Arquitectura
 
 ```text
 INTERNET / MÓDEM
