@@ -1,4 +1,4 @@
-# 🏗️ K8s Security Lab & Wazuh SIEM + Suricata IDS
+# 🏗️ Security Lab & Wazuh SIEM + Suricata IDS
 
 Laboratorio virtualizado de infraestructura en contenedores, segmentación de red, detección de intrusiones y respuesta automática ante amenazas, construido sobre **VirtualBox** con criterios de operación y resolución de incidentes reales.
 
